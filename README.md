@@ -1,4 +1,5 @@
-# UdaXtudio is a native Android photo and Motion Photo grading studio designed for photographers and visual storytellers who demand precision, speed, and tactile control. Crafted with adaptive Liquid Glass and Polaroid themes, UdaXtudio delivers a 1:1 color-matched pipeline—ensuring every color profile, 3D .cube LUT, tone adjustment, blur, and frame you see on screen matches your final export.
+# UdaXtudio, 
+is a native Android photo and Motion Photo grading studio designed for photographers and visual storytellers who demand precision, speed, and tactile control. Crafted with adaptive Liquid Glass and Polaroid themes, UdaXtudio delivers a 1:1 color-matched pipeline—ensuring every color profile, 3D .cube LUT, tone adjustment, blur, and frame you see on screen matches your final export.
 
 Built for effortless mobile post-production, it packs over 50 iconic camera and film profiles (ZEISS, Fuji, Hasselblad, ARRI, Leica, Kodak, and more), a responsive 2D Color Pad, 24 Pro Tune parameters, and an artistic blur engine with Reverse Blur Selection. Complete your shots with 28 ZEISS and editorial watermark frames—including the signature Corner Glass HUD and dynamic frosted glass surfaces—4-sided Free Transform cropping, full EXIF metadata preservation, and smooth 12-second Slow-Motion MP4 export for Motion Photos.
 
@@ -7,7 +8,23 @@ UdaXtudio adalah studio color grading foto dan Motion Photo native Android yang 
 Dirancang untuk post-production mobile yang mulus, aplikasi ini dibekali 50+ profil kamera dan film ikonik (ZEISS, Fuji, Hasselblad, ARRI, Leica, Kodak, dan lainnya), 2D Color Pad yang responsif, 24 parameter Pro Tune, serta mesin Artistic Blur lengkap dengan fitur Reverse Blur Selection. Sempurnakan karyamu dengan 28 preset watermark ZEISS & editorial—termasuk Corner Glass HUD dan permukaan kaca buram dinamis—crop Free Transform 4-sisi, pelestarian metadata EXIF penuh, serta ekspor Motion Photo ke video MP4 Slow-Motion 12 detik yang halus.
 
 ---
+## 📸 Screenshots & Sample Results
 
+<p align="center">
+  <img src="Screenshot_20261127_001806.jpg" width="210" />
+  <img src="Screenshot_20261127_001933.jpg" width="210" />
+  <img src="Screenshot_20261127_001941.jpg" width="210" />
+  <img src="Screenshot_20261127_002029.jpg" width="210" />
+  <img src="Screenshot_20261127_002046.jpg" width="210" />
+  <img src="Screenshot_20261127_002053.jpg" width="210" />
+  <img src="Screenshot_20261127_002121.jpg" width="210" />
+  <img src="Screenshot_20261127_002132.jpg" width="210" />
+  <img src="Screenshot_20261127_002156.jpg" width="210" />
+  <img src="Screenshot_20261127_002218.jpg" width="210" />
+  <img src="Screenshot_20261127_002233.jpg" width="210" />
+  <img src="UdaXtudio_20261127_002301.png" width="210" />
+  <img src="UdaXtudio_20261127_003648.jpg" width="210" />
+</p>
 ## ✨ Fitur Utama (Features)
 
 ### 🎨 Looks, Color Profiles & 3D LUT
